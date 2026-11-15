@@ -4,7 +4,7 @@
     "id": "crackls315-segmentation",
     "name": "CrackLS315",
     "short_name": "crackls315-seg",
-    "description": "Segmentation packaging of CrackLS315 from DeepCrack, with pixel-level crack masks from line-array pavement imagery captured under laser illumination.",
+    "description": "CrackLS315 is a pavement crack segmentation subset from the DeepCrack benchmark containing 315 top-down line-array road-surface images (512x512, 1 mm ground sampling distance) captured under laser illumination with pixel-level binary crack masks.",
     "year": 2019
   },
   "project_context": {
@@ -120,9 +120,11 @@
         "annotation_coverage": 0.9841,
         "dataset_size": "98.80 MB",
         "dataset_size_bytes": 103595572,
-        "dataset_file_count": 630
+        "dataset_file_count": 630,
+        "annotated": true
       }
-    }
+    },
+    "n_images_in_annotated_splits": 315
   },
   "geographic_coverage": {
     "countries": [
@@ -136,39 +138,39 @@
     "temporal_scope": "Published 2019"
   },
   "quality_assurance": {
-    "annotation_quality": "Pixel-level masks distributed in the DeepCrack dataset release",
+    "annotation_quality": "Pixel-level binary crack masks distributed in the DeepCrack dataset release (310 images with non-empty crack masks and 5 images, 0045-1, 0057-1, 0076-2, 0085-3, and 0116-2, with empty background masks).",
     "inter_annotator_agreement": "Not reported",
     "review_status": "Published research dataset"
   },
   "authors": [
     {
       "name": "Qin Zou",
-      "affiliation": "Wuhan University",
+      "affiliation": "School of Computer Science, Wuhan University, Wuhan, China",
       "role": "Dataset Creator"
     },
     {
       "name": "Zheng Zhang",
-      "affiliation": "Wuhan University",
+      "affiliation": "School of Computer Science, Wuhan University, Wuhan, China",
       "role": "Dataset Creator"
     },
     {
       "name": "Qingquan Li",
-      "affiliation": "Shenzhen University",
+      "affiliation": "Shenzhen Key Laboratory of Spatial Smart Sensing and Service, Shenzhen University, Shenzhen, China",
       "role": "Dataset Creator"
     },
     {
       "name": "Xianbiao Qi",
-      "affiliation": "Shenzhen Research Institute of Big Data",
+      "affiliation": "Shenzhen Research Institute of Big Data, Shenzhen, China",
       "role": "Dataset Creator"
     },
     {
       "name": "Qian Wang",
-      "affiliation": "Wuhan University",
+      "affiliation": "School of Computer Science, Wuhan University, Wuhan, China",
       "role": "Dataset Creator"
     },
     {
       "name": "Song Wang",
-      "affiliation": "University of South Carolina",
+      "affiliation": "Department of Computer Science and Engineering, University of South Carolina, Columbia, SC, USA",
       "role": "Dataset Creator"
     }
   ],
@@ -180,7 +182,7 @@
     "homepage": "https://github.com/qinnzou/DeepCrack"
   },
   "citation": {
-    "bibtex": "@article{zou2018deepcrack,\n  title = {Deepcrack: Learning Hierarchical Convolutional Features for Crack Detection},\n  author = {Zou, Qin and Zhang, Zheng and Li, Qingquan and Qi, Xianbiao and Wang, Qian and Wang, Song},\n  journal = {IEEE Transactions on Image Processing},\n  volume = {28},\n  number = {3},\n  pages = {1498--1512},\n  year = {2019},\n  url = {https://ieeexplore.ieee.org/document/8517148}\n}"
+    "bibtex": "@article{zou2019deepcrack,\n  title = {DeepCrack: Learning Hierarchical Convolutional Features for Crack Detection},\n  author = {Zou, Qin and Zhang, Zheng and Li, Qingquan and Qi, Xianbiao and Wang, Qian and Wang, Song},\n  journal = {IEEE Transactions on Image Processing},\n  volume = {28},\n  number = {3},\n  pages = {1498--1512},\n  year = {2019},\n  doi = {10.1109/TIP.2018.2878966},\n  url = {https://ieeexplore.ieee.org/document/8517148}\n}"
   },
   "tags": [
     "segmentation",
