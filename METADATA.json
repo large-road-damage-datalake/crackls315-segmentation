@@ -138,7 +138,7 @@
     "temporal_scope": "Published 2019"
   },
   "quality_assurance": {
-    "annotation_quality": "Pixel-level binary crack masks distributed in the DeepCrack dataset release (310 images with non-empty crack masks and 5 images, 0045-1, 0057-1, 0076-2, 0085-3, and 0116-2, with empty background masks).",
+    "annotation_quality": "Pixel-level binary crack masks distributed in the DeepCrack dataset release (310 images with non-empty crack masks and 5 with empty background masks).",
     "inter_annotator_agreement": "Not reported",
     "review_status": "Published research dataset"
   },

@@ -11,7 +11,7 @@ CrackLS315 is a pavement crack segmentation subset released with the DeepCrack b
 - Classes: 1 (crack)
 - Annotation format: paired bitmap masks
 
-The dataset contains 315 top-down line-array pavement images (`512x512`, 1 mm ground sampling distance) captured under laser illumination (310 images contain non-empty crack masks and 5 images, `0045-1.bmp`, `0057-1.bmp`, `0076-2.bmp`, `0085-3.bmp`, and `0116-2.bmp`, have empty background masks).
+The dataset contains 315 top-down line-array pavement images (`512x512`, 1 mm ground sampling distance) captured under laser illumination (310 images contain non-empty crack masks and 5 have empty background masks).
 
 ## Source Dataset
 
