@@ -140,6 +140,21 @@
     },
     "n_images_in_annotated_splits": 315
   },
+  "image_overlap": {
+    "n_unique_images": 315,
+    "rule": "Copies, resized copies and crops of an image in another LRDDB package count once, in the package that holds the original.",
+    "audit_date": "2026-12-10",
+    "counted_elsewhere": [],
+    "duplicate_files": 0,
+    "reused_by": [
+      {
+        "dataset": "udtiri-crack-segmentation",
+        "n_images": 187,
+        "relation": "crops",
+        "detail": "Crops of CrackLS315 images."
+      }
+    ]
+  },
   "geographic_coverage": {
     "countries": [
       {
